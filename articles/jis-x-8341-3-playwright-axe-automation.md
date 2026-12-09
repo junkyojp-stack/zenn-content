@@ -1,6 +1,6 @@
 ---
 title: "JIS X 8341-3の40ページ一括診断と附属書JBをPlaywright + axe-coreで自動化する"
-emoji: "🛡️"
+emoji: "🔍"
 type: "tech"
 topics: ["accessibility", "wcag", "playwright", "nodejs", "jisx8341"]
 published: true
