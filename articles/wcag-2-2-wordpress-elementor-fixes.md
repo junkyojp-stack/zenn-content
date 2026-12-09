@@ -1,5 +1,5 @@
 ---
-title: "WordPress / Elementor サイトで実測頻発する WCAG 2.2 AA・JIS X 8341-3 違反トップ6とコピペ追加CSS修正集"
+title: "WordPress/Elementorで頻発するWCAG 2.2 AA・JIS違反6選と追加CSS修正集"
 emoji: "🎨"
 type: "tech"
 topics: ["wordpress", "accessibility", "wcag", "css", "elementor"]
