@@ -1,5 +1,5 @@
 ---
-title: "WordPress/Elementorで頻発するWCAG 2.2 AA・JIS違反6選と追加CSS修正集"
+title: "WordPress/Elementorで頻発するWCAG 2.2 AA・JIS違反5選と追加CSS修正集"
 emoji: "🎨"
 type: "tech"
 topics: ["wordpress", "accessibility", "wcag", "css", "elementor"]
@@ -8,7 +8,7 @@ published: true
 
 企業のコーポレートサイトや店舗・採用サイトで最もシェアが高い **WordPress + Elementor（ページビルダー）** 環境を Headless Chromium + `axe-core` + WCAG 2.2 拡張ルールで自動診断すると、驚くほど共通したパターンでアクセシビリティ違反（および予約・問い合わせ離脱要因）が見つかります。
 
-本記事では、実務で頻発する **6つの典型的なつまずきポイント** と、制作現場ですぐ使える修正方法をまとめます。
+本記事では、実務で頻発する **5つの典型的なつまずきポイント** と、制作現場ですぐ使える修正方法をまとめます。
 
 ---
 
@@ -95,10 +95,11 @@ Elementor のテーマビルダー（ヘッダー/フッター/本文テンプ�
 
 ---
 
-## 6. 自分のサイト・制作案件を無料チェックする
+## まとめ：自分のサイト・制作案件を無料チェックする
 
 自分の WordPress サイトに上記の問題が何件あるかは、**[Junkyo（準拠）の無料ライブ診断](https://junkyo.jp/#scanner)** に URL を入力するだけで数秒で検査できます。
 
 制作会社や複数サイト管理では、サイト全体のクロール・目視チェックリスト管理・自社ロゴ入りクライアント納品レポート作成・CI 自動ゲートも活用できます。
 * [Junkyo（準拠）無料診断＆ワークスペース](https://junkyo.jp/)
 * [GitHub Actions 用無料アクセシビリティチェック (`junkyo-action@v1`)](https://github.com/junkyojp-stack/junkyo-action)
+* [制作会社向け JIS X 8341-3 ガイド・開発記録（note）](https://note.com/junkyojp)
